@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Awareness Training</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Phishing Awareness Training</h1>
+    <p>Learn how to recognize and avoid phishing attacks.</p>
+</header>
+
+<section>
+    <h2>1. What is Phishing?</h2>
+    <p>
+        Phishing is a cyberattack where attackers pretend to be trusted
+        organizations or individuals to steal sensitive information such as
+        usernames, passwords, banking information, and personal details.
+    </p>
+</section>
+
+<section>
+    <h2>2. Recognizing Phishing Emails</h2>
+    <ul>
+        <li>Suspicious sender address</li>
+        <li>Urgent or threatening language</li>
+        <li>Unexpected attachments</li>
+        <li>Requests for personal information</li>
+        <li>Grammar and spelling mistakes</li>
+    </ul>
+</section>
+
+<section>
+    <h2>3. Recognizing Fake Websites</h2>
+    <ul>
+        <li>Check the URL carefully</li>
+        <li>Look for HTTPS</li>
+        <li>Watch for misspelled domains</li>
+        <li>Poor website design</li>
+        <li>Unexpected login requests</li>
+    </ul>
+</section>
+
+<section>
+    <h2>4. Social Engineering Tactics</h2>
+    <ul>
+        <li>Impersonation</li>
+        <li>Creating urgency</li>
+        <li>Fear tactics</li>
+        <li>Authority manipulation</li>
+        <li>Trust exploitation</li>
+    </ul>
+</section>
+
+<section>
+    <h2>5. Real-World Examples</h2>
+
+    <h3>Phishing Email Example</h3>
+    <img src="images/phishing-email.png" alt="Phishing Email" class="example-image">
+
+    <h3>Fake Website Example</h3>
+    <img src="images/fake-website.jpg" alt="Fake Website" class="example-image">
+
+    <h3>Real vs Fake Website</h3>
+    <img src="images/real-vs-fake.png" alt="Real vs Fake Website" class="example-image">
+</section>
+
+<section>
+    <h2>6. Best Practices to Avoid Phishing</h2>
+    <ul>
+        <li>Verify sender identity</li>
+        <li>Do not click suspicious links</li>
+        <li>Enable Multi-Factor Authentication</li>
+        <li>Keep software updated</li>
+        <li>Report suspicious emails</li>
+    </ul>
+</section>
+
+<section>
+    <h2>7. Interactive Quiz</h2>
+
+    <form id="quizForm">
+
+        <p>1. Which is a sign of a phishing email?</p>
+        <input type="radio" name="q1" value="correct"> Urgent request for information<br>
+        <input type="radio" name="q1" value="wrong"> Friendly greeting<br><br>
+
+        <p>2. What should you verify before entering credentials?</p>
+        <input type="radio" name="q2" value="correct"> Website URL<br>
+        <input type="radio" name="q2" value="wrong"> Background color<br><br>
+
+        <p>3. What does HTTPS indicate?</p>
+        <input type="radio" name="q3" value="correct"> Secure communication<br>
+        <input type="radio" name="q3" value="wrong"> Free website<br><br>
+
+        <p>4. Social engineering attacks rely on?</p>
+        <input type="radio" name="q4" value="correct"> Human manipulation<br>
+        <input type="radio" name="q4" value="wrong"> Hardware damage<br><br>
+
+        <p>5. What should you do with suspicious emails?</p>
+        <input type="radio" name="q5" value="correct"> Report them<br>
+        <input type="radio" name="q5" value="wrong"> Reply immediately<br><br>
+
+        <button type="button" onclick="checkQuiz()">
+            Submit Quiz
+        </button>
+
+    </form>
+
+    <h3 id="result"></h3>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
